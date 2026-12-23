@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">Giúp Frostify tự động nhấn nút \"Buộc dừng\" trong trang Thông tin ứng dụng khi bạn yêu cầu đóng các ứng dụng chạy nền. Frostify chỉ hoạt động trong quá trình ngủ đông, không đọc nội dung cá nhân hay thu thập dữ liệu.</string>
+    <string name="accessibility_service_label">Frostify • Trợ lý Ngủ đông</string>
+    <string name="app_name">Frostify</string>
+    <string name="quick_tile_label">Ngủ đông nhanh</string>
+    <string name="shortcut_hibernate_long">Đóng ứng dụng chạy nền ngay</string>
+    <string name="shortcut_hibernate_short">Ngủ đông ngay</string>
+    <style name="Theme.Frostify" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

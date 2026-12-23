@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized Eco-Leaf + Frost Crystal Icon -->
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M72,32 C50,32 34,46 34,68 C34,71 34.5,73.5 35.5,76 C47,63 59,53 73,46 C61,55 49,66 40,79 C44,80.5 48.5,81 53,81 C71,81 82,66 82,42 C82,36 78,32 72,32 Z" />
+    <path
+        android:strokeColor="#CCFBF1"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2"
+        android:pathData="M36,38 L36,48 M31,43 L41,43" />
+</vector>
